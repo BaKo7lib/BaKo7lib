@@ -12,10 +12,10 @@ Write-Host "nlawjo 3la updates..." -ForegroundColor Cyan
 
 try {
     Invoke-WebRequest -Uri $url -OutFile $exe -ErrorAction Stop
-    Write-Host "BaKo7lib tsabetlk!" -ForegroundColor Green
+    Write-Host "BaKo7lib tsabettlk!" -ForegroundColor Green
     Start-Process $exe
 }
 catch {
-    Write-Host "Download failed!" -ForegroundColor Red
+    Write-Host "ma7abtch tetsabb!" -ForegroundColor Red
     Write-Host $_.Exception.Message
 }
